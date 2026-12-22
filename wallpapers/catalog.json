@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "all",
+      "label": "Todos"
+    },
+    {
+      "id": "live",
+      "label": "Live Wallpapers"
+    },
+    {
+      "id": "anime",
+      "label": "Anime"
+    },
+    {
+      "id": "games",
+      "label": "Jogos"
+    },
+    {
+      "id": "nature",
+      "label": "Natureza"
+    },
+    {
+      "id": "space",
+      "label": "Espaço"
+    },
+    {
+      "id": "cars",
+      "label": "Carros"
+    },
+    {
+      "id": "city",
+      "label": "Cidades"
+    },
+    {
+      "id": "animals",
+      "label": "Animais"
+    },
+    {
+      "id": "oled",
+      "label": "OLED"
+    },
+    {
+      "id": "minimal",
+      "label": "Minimalista"
+    },
+    {
+      "id": "abstract",
+      "label": "Abstrato"
+    },
+    {
+      "id": "cyberpunk",
+      "label": "Cyberpunk"
+    },
+    {
+      "id": "fantasy",
+      "label": "Fantasia"
+    }
+  ],
+  "wallpapers": []
+}
