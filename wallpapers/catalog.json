@@ -58,5 +58,57 @@
       "label": "Fantasia"
     }
   ],
-  "wallpapers": []
+  "wallpapers": [
+    {
+      "id": "tg_43495",
+      "name": "Ryomen Sukuna e Yuji Itadori",
+      "author": "Wallpaper HD/4K (Amanda)",
+      "author_url": "https://t.me/amandinhawallpaper",
+      "thumbnail_url": "https://raw.githubusercontent.com/S-Marcos-S/Wallpapers-/main/wallpapers/thumbnails/tg_43495.webp",
+      "full_url": "https://raw.githubusercontent.com/S-Marcos-S/Wallpapers-/main/wallpapers/full/tg_43495.jpg",
+      "primary_color": "#ff0033",
+      "category": "anime",
+      "type": "image",
+      "is_live": false,
+      "tags": [
+        "anime",
+        "jujutsu kaisen",
+        "sukuna",
+        "itadori",
+        "dark",
+        "oled",
+        "red"
+      ],
+      "search_terms": [
+        "jujutsu kaisen",
+        "ryomen sukuna",
+        "yuji itadori",
+        "anime",
+        "rei das maldições",
+        "dark",
+        "oled",
+        "vermelho",
+        "red aura",
+        "maldição",
+        "sorcerer"
+      ],
+      "content_hash": "78ef6f745fd8dbf092d81ee23f6038eb",
+      "classified_by": "gemini",
+      "visual_hash": "ccdcd0b1b8ccf070",
+      "pt_title_reviewed": true
+    }
+  ],
+  "telegram_hd_total": 20733,
+  "backfill_cursor_id": 43495,
+  "latest_notification": {
+    "id": "notif_1797951158",
+    "title": "Sukuna e Itadori chegaram!",
+    "message": "Confira 1 novo wallpaper épico de Anime",
+    "count": 1,
+    "wallpaper_ids": [
+      "tg_43495"
+    ],
+    "timestamp": 1797951158266,
+    "generated_by": "gemini"
+  }
 }

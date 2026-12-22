@@ -1,9 +1,11 @@
 {
-  "id": "",
-  "title": "",
-  "message": "",
-  "count": 0,
-  "wallpaper_ids": [],
-  "timestamp": 0,
-  "generated_by": "fallback"
+  "id": "notif_1797951158",
+  "title": "Sukuna e Itadori chegaram!",
+  "message": "Confira 1 novo wallpaper épico de Anime",
+  "count": 1,
+  "wallpaper_ids": [
+    "tg_43495"
+  ],
+  "timestamp": 1797951158266,
+  "generated_by": "gemini"
 }
