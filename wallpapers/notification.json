@@ -1,11 +1,32 @@
 {
-  "id": "notif_1797951158",
-  "title": "Sukuna e Itadori chegaram!",
-  "message": "Confira 1 novo wallpaper épico de Anime",
-  "count": 1,
+  "id": "notif_1798027637",
+  "title": "Preto OLED absoluto!",
+  "message": "22 novos wallpapers escuros para sua tela",
+  "count": 22,
   "wallpaper_ids": [
-    "tg_43495"
+    "tg_47102",
+    "tg_47101",
+    "tg_47100",
+    "tg_47099",
+    "tg_47098",
+    "tg_47097",
+    "tg_47084",
+    "tg_47083",
+    "tg_47082",
+    "tg_47081",
+    "tg_47076",
+    "tg_47075",
+    "tg_47074",
+    "tg_47073",
+    "tg_47068",
+    "tg_47067",
+    "tg_47066",
+    "tg_47065",
+    "tg_47060",
+    "tg_47059",
+    "tg_47058",
+    "tg_47057"
   ],
-  "timestamp": 1797951158266,
+  "timestamp": 1798027637427,
   "generated_by": "gemini"
 }
